@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Portfolio.css">
+</head>
+<body>
+    <nav>
+        <div class="Logo">My Portfolio</div>
+        <ul>
+            <li><a href="#slide1">Home</a></li>
+            <li><a href="#slide2">About me</a></li>
+            <li><a href="#slide3">Hobbies</a></li>
+        </ul>
+    </nav>
+
+    <div class="Slides" id="slide1">
+        <div class="content1">
+            <div class="textbox">
+                <h1>It's Me Isskurt!!</h1>
+                <h3>Kurt Angelu Perez</h3>
+                <p>Success is not final, and failure is not fatal it is the courage to continue that truly counts. Even when the journey feels impossible, remember that it always seems that way until it’s done. Every hardship you face is preparing you for an extraordinary destiny, and every step forward, no matter how small, brings you closer to your dreams. Don’t watch the clock; do what it does keep going. Push yourself, because no one else can walk your path for you. Believe in yourself, for once you do, you are already halfway there. Great things never come from comfort zones, so embrace the challenges, trust your strength, and turn your imagination into reality. Dream it, wish it, and then do it.</p>
+            </div>
+            <div class="img1">
+                <img src="https://i.pinimg.com/originals/61/8d/ce/618dced635297fcd3bf7681555ab489d.gif" alt="starrynight">
+            </div>
+        </div>
+    </div>
+
+    <div class="Slides2" id="slide2">
+        <div class="content2">
+            <div class="textbox2">
+                <h1>Hi, I'm Kurt Angelu Perez</h1>
+                <h4>I consider myself an ambivert, someone who can adapt to both social and quiet environments depending on the situation. I can be a little forgetful at times, but I balance that with being understanding and open-minded toward others. Patience is one of my strongest qualities, allowing me to handle challenges and people with calmness and care. Altogether, these traits shape me into someone who values connection while also embracing personal growth.</h4>
+            </div>
+            <div class="img2">
+                <img src="https://i.pinimg.com/236x/d1/5a/c0/d15ac06d8d2d3159e8d133e5e9622c3a.jpg" alt="Me">
+            </div>
+        </div>
+    </div>
+
+    <div class="Slides3" id="slide3">
+        <div class="content3">
+            <h1 class="hobbies-title">My Hobbies</h1>
+            <div class="hobby-list">
+                <div class="hobby">
+                    <img src="https://i.pinimg.com/736x/d9/a1/69/d9a169b14075e076a38698a0fd1e0b7e.jpg" alt="Playing ML">
+                    <h3>Playing Mobile Legends</h3>
+                </div>
+                <div class="hobby">
+                    <img src="https://i.pinimg.com/originals/02/6f/1d/026f1d0117d830a54b895816748f49e0.gif" alt="Watching Anime">
+                    <h3>Watching Anime</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      document.querySelectorAll('.hobby').forEach(hobby => {
+        const img = hobby.querySelector('img');
+        hobby.addEventListener('mouseenter', () => {
+          img.style.transform = 'scale(1.1)';
+          img.style.boxShadow = '0 0 20px #FFD700, 0 0 40px #FFD700';
+        });
+        hobby.addEventListener('mouseleave', () => {
+          img.style.transform = 'scale(1)';
+          img.style.boxShadow = '0 0 10px #FFD700';
+        });
+      });
+    </script>
+</body>
+</html>
